@@ -1,0 +1,10 @@
+scenario,sku,category,stockout_probability,expected_lost_units,expected_lost_margin,average_fill_rate,average_lead_time_days,p95_lead_time_days,target_service_level,recommended_safety_stock,recommended_reorder_point,reorder_point_gap,reorder_point_change_needed,break_even_elasticity,expedite_economic_at_elasticity_1_5
+Baseline,Alder Accent Chair,Accent Chairs,0.1384,2.40,235.82,0.9957,43.74,51.00,0.95,47.46,309.89,-19.89,19.89,11.14,True
+Baseline,Harbor Nightstand,Bedroom Furniture,0.0928,2.07,175.99,0.9974,43.74,51.00,0.95,65.26,437.09,-17.09,17.09,14.09,True
+Baseline,Benton Bookshelf,Living Room Furniture,0.0563,0.64,71.25,0.9984,43.75,51.00,0.95,34.05,217.78,-2.78,2.78,14.98,True
+Reduced Sailings 15%,Alder Accent Chair,Accent Chairs,0.2526,6.09,599.62,0.9889,45.34,54.00,0.95,55.89,327.90,-37.90,37.90,7.84,True
+Reduced Sailings 15%,Harbor Nightstand,Bedroom Furniture,0.1965,6.20,526.81,0.9920,45.27,54.00,0.95,77.83,462.58,-42.58,42.58,9.56,True
+Reduced Sailings 15%,Benton Bookshelf,Living Room Furniture,0.1342,2.06,230.23,0.9947,45.31,54.00,0.95,40.03,230.33,-15.33,15.33,10.61,True
+Reduced Sailings 20%,Alder Accent Chair,Accent Chairs,0.3079,8.38,824.78,0.9848,46.16,56.00,0.95,59.78,336.74,-46.74,46.74,6.75,True
+Reduced Sailings 20%,Harbor Nightstand,Bedroom Furniture,0.2537,8.69,739.03,0.9888,46.16,56.00,0.95,82.86,475.26,-55.26,55.26,8.01,True
+Reduced Sailings 20%,Benton Bookshelf,Living Room Furniture,0.1773,2.92,325.84,0.9925,46.12,56.00,0.95,42.68,236.37,-21.37,21.37,9.21,True
